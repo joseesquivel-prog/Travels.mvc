@@ -1,0 +1,21 @@
+
+
+# Ignorar dependencias locales
+node_modules/
+
+# Ignorar archivos generados en la compilación
+dist/
+build/
+
+# Ignorar archivos de configuración de IDE
+.vscode/
+.idea/
+
+
+
+
+
+
+
+
+
